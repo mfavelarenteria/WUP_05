@@ -27,7 +27,7 @@ $H_A$ - triUmp was effective towards female participants, the medication was abl
 <!--Decide on your methods:  use "variable analysis" or other appropriate descriptors.  Make sure to choose at least one graphical method and at least one numerical method. Discuss what data manipulations may be needed for example subsetting or other binning procedures and what sort of graphical displays and inferential tools will be used!-->
 
 In our research we have two categorical variables. 
-The patients that recieved the treatmeant (triUmpsal) or not is a categorical variable. 
+The patients that received the treatmeant (triUmpsal) or not is a categorical variable. 
 The HIV status of the patients after receiving treatment (triUmpsal) is also a categorical variable. In order to test the data we have to subset the female population (11,768) from the whole data set of participants taken (21,743), in order to see only females data.
 
 # Results
@@ -37,8 +37,19 @@ The HIV status of the patients after receiving treatment (triUmpsal) is also a c
 ## Descriptive Results
 
 ### Graphical Descriptive Results
-
 <!--Graphical results here.  Make sure to show your code.  Provide appropriate labels for axes, giving units if possible, and provide a good title for the graph, too.  Use the graphical results to describe the patterns if any that exist in the data as focused toward the research question. Bottom line is to explain the features of the graph that are relevant to conforming or departing to what is expected by your null hypothesis !-->
+```{r}
+Females <- filter(triUmp,gender=="F")
+```
+
+```{r}
+barchartGC(~infected + treatment,data=Females)
+barchartGC(~infected + treatment,data=Females, type="percent")
+
+```
+
+This bar graph displays the portion of females who either received the treatment or placebo and whether or not they developed aids. From what the drug side displays, it is performing horribly and not preventing anything. Even on the side that shows primarily the aids statistics it can be seen that there is a much larger portion of people who developed aids amongst the drug group compared to the placebo group. 58% infected by aids while using preventative drug and 40% infected while using placebo drug. 
+
 
 ### Numerical Descriptive Results
 

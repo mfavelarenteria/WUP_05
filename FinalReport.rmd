@@ -68,10 +68,10 @@ chisq.test(table2)
 chisqtestGC(table2)
 fisher.test(table2)
 ```
-The test shows us that we have a p-value that is way less than 0.05 (p-value = 6.596e-05) which means we reject the nullhypothesis and have substantial data to conclude that the preventative Aid drug is not effective but can be associated with leading to higher risks of developing Aids. 
+The test shows us that we have a p-value that is way less than 0.05 (p-value = 6.596e-05) which means we reject the null hypothesis and have substantial data to conclude that the preventative Aid drug is not effective but can be associated with leading to higher risks of developing Aids. 
 
 # Discussion and Conclusion
 
-<!--Discussion and conclusion here.  If you found a relationship be sure to consider whether the relationship occurs because one of the variavbles causes the other, or whether they perhasps are related for some other reason.  Watch the chapter 6 videos from the GeorgeTown videos collection.!-->
+<!--Discussion and conclusion here.  If you found a relationship be sure to consider whether the relationship occurs because one of the variables causes the other, or whether they perhaps are related for some other reason.  Watch the chapter 6 videos from the GeorgeTown videos collection.!-->
 
-
+Our goal was to conclude if a new preventative aides drug (triUmpsal) was affective amongst females we decided to run various tests. The sample we took was able to help us conclude that there is statistically significant evidence to reject the null hypothesis. With an extremely low p-value of 6.596e-05 we can see that the drug was not effective. The evidence wasn't showing significant data that the drug was helping prevent aids but if anything demonstrated that the females who took the preventative drug had a significantly higher chance of developing aids. In conclusion triUmpsal was not effective. 

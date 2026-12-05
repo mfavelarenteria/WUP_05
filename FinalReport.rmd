@@ -28,7 +28,7 @@ $H_A$ - triUmp was effective towards female participants, the medication was abl
 
 In our research we have two categorical variables. 
 The patients that received the treatmeant (triUmpsal) or not is a categorical variable. 
-The HIV status of the patients after receiving treatment (triUmpsal) is also a categorical variable. In order to test the data we have to subset the female population (11,768) from the whole data set of participants taken (21,743), in order to see only females data.
+The HIV status of the patients after receiving treatment (triUmpsal) is also a categorical variable. In order to test the data we have to subset the female population (11,768) from the whole data set of participants taken (21,743), in order to see only females data. I will be using the cat~cat template. 
 
 # Results
 
@@ -54,7 +54,12 @@ This bar graph displays the portion of females who either received the treatment
 ### Numerical Descriptive Results
 
 <!--Numerical results go here. Use the numerical results to describe the patterns if any that exist in the data as focused toward the research question!-->
-
+```{r}
+table2 <- xtabs(~infected + treatment, data=Females)
+rowPerc(table2)
+colPerc(table2)
+```
+The numerical results show and verify what the previous grahp was showing us, females who took the preventative drug were more likely and did develop aids compared to the females who didn't take the drug. 58.82% were in the drug group and also developed aids, while 41.18% were in the placebo group while developing aids. The act of taking the preventative drug overall did make the females more likely to contract the disease according to our data.  
 ## Inferential Results
 
 <!--State hypothesis clearly.  Make sure your discussion of the inferential test covers all the aspects that the test output produces, such as test statistic, p-value etc.  Make a decision about the null hypothesis, explain the assumptions on which the selected test/procedure was based, and why the chosen procedure satisfys the assumptions and is appropriate to answer the research question!-->
